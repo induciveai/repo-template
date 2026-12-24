@@ -33,7 +33,7 @@ Then open `SETUP.md` and work through the post-clone checklist (~10 minutes).
 - PRs carry evidence: plan, test output, and Visual QA screenshots for anything visible.
 - Comments explain why, never what; no commented-out code.
 - Reuse before adding (rule of three); duplication over the wrong abstraction.
-- Merge only on the owner's explicit request; the engineer reviews every PR.
+- A reviewer who did not write the change merges once it passes and checks are green.
 - CI must be green before merge; broken main is fixed or reverted immediately.
 
 GitHub templates are copy-at-creation: changes here do not reach existing repos;
